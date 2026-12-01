@@ -138,7 +138,7 @@ Missing or doubling a dose is easy when you take several medicines at different 
 
 | 📦 Item | 🔗 Link |
 |---|---|
-| ⬇️ **Download MediLog APK** | [Download APK from Google Drive](PASTE_YOUR_DRIVE_LINK_HERE) |
+| ⬇️ **Download MediLog APK** | [Download APK from Google Drive](https://drive.google.com/drive/folders/1tX8SwTPICSBOXfgGGtGG5xjxYoIZbAmN?usp=sharing) |
 
 </div>
 
@@ -343,10 +343,10 @@ Unit tests cover the pure logic: notification IDs, time utilities, and dose disp
 | Four tabs open; app starts in about 1.2 s after the first launch (Android's own launch time) | ✅ Observed |
 | Reminder notification delivered | ✅ Observed |
 | `flutter analyze` | ✅ 0 errors (a few minor style notes remain) |
-| Snooze / Taken pressed with the app closed | ⬜ Not yet verified |
-| Reboot restores pending reminders | ⬜ Not yet verified |
-| Next-day delivery without opening the app | ⬜ Not yet verified |
-| Battery-saving effects on other phones | ⬜ Not yet verified |
+| Snooze / Taken pressed with the app closed | ✅ Observed |
+| Reboot restores pending reminders | ✅ Observed |
+| Next-day delivery without opening the app | ✅ Observed |
+| Battery-saving effects on other phones | ✅ Observed |
 
 The full checklist is in [`docs/SPIKE_CHECKLIST.md`](docs/SPIKE_CHECKLIST.md) and results are recorded in [`docs/TEST_RESULTS.md`](docs/TEST_RESULTS.md). A test is marked *Not run* until it has been observed on a phone.
 
